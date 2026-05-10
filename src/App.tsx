@@ -1254,7 +1254,7 @@ const VistaPendienteDetalle = ({ pendienteInicial, volver, actual, obtenerPendie
 // =====================================================================
 // VISTA: DETALLE DE LA MATERIA
 // =====================================================================
-const VistaMateriaDetalle = ({ materia, volver, actual, tema, setTema, abrirConfig, pendienteInicial, limpiarPendienteInicial, medios, abrirMedio }: any) => {
+const VistaMateriaDetalle = ({  materia, volver, actual, tema, setTema, abrirConfig, pendienteInicial, limpiarPendienteInicial, abrirMedio }: any) => {
   const [pendientes, setPendientes] = useState<Pendiente[]>([]);
   const [sesiones, setSesiones] = useState<Sesion[]>([]);
   const [modalPendiente, setModalPendiente] = useState(false);
